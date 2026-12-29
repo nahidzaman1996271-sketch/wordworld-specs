@@ -8,7 +8,7 @@ Deadline: January 26, 2027, 4:00 AM Dhaka. Target: January 24, 11:00 PM.
 | Tagline | Say it, check it, spell it: German practice on the things in your room. |
 | Built with | lens-studio, typescript, claude-code, clad, spectacles-interaction-kit, ui-kit, node.js, python |
 | Repo | https://github.com/nahidzaman1996271-sketch/wordworld-specs (private until the final step) |
-| Video | *Nahid adds the YouTube link* |
+| Video | https://www.youtube.com/watch?v=WIgnykzGeNU |
 | Cover picture | `docs/screenshots/m3-full-word.png` |
 | Team | Nahid Ibn Zaman, Mahmuda Khanum Dristy, Farhan Ishraq Ifti, SM Kaif |
 
@@ -27,9 +27,9 @@ Be open about these: it runs in the preview, it does not recognise objects, it d
 
 ## Final checklist
 
-- [ ] Video is under 2 minutes and **public** on YouTube
-- [ ] Video shows the Lens running in the preview, with no copyrighted music
-- [ ] Video is in English or has English subtitles
+- [x] Video is under 2 minutes and **public** on YouTube
+- [x] Video shows the Lens running in the preview, with no copyrighted music
+- [x] Video is in English or has English subtitles
 - [x] Description is in Nahid's own words
 - [ ] `devpost/design-brief.md` is in the repo
 - [x] Test parts removed from the Lens
