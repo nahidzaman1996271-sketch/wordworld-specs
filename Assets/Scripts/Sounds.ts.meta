@@ -1,0 +1,83 @@
+- !<AssetImportMetadata/afecb492-a463-4ff7-ab31-cd8d9a28c33e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 71d43697-83bb-4a06-b6a8-1666de21c2c3
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 71d43697-83bb-4a06-b6a8-1666de21c2c3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 966db2b0-e329-4705-9f99-1991fc0457ca
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/966db2b0-e329-4705-9f99-1991fc0457ca>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: cdee7f3f-de50-4cfa-b23e-774e12a89af2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cat: false
+    chair: false
+    cuePlayer: false
+    door: false
+    effectPlayer: false
+    neutral: false
+    nextWord: false
+    phone: false
+    right: false
+    table: false
+    wordPlayer: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - chair: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      table: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      cat: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      door: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      phone: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      right: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      neutral: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      nextWord: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      wordPlayer: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      effectPlayer: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      cuePlayer: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"German recordings, without der / die / das"}'
+    - // @input Asset.AudioTrackAsset chair
+    - // @input Asset.AudioTrackAsset table
+    - // @input Asset.AudioTrackAsset cat
+    - // @input Asset.AudioTrackAsset door
+    - // @input Asset.AudioTrackAsset phone
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Soft sounds, made by tools/make_sounds.py"}'
+    - // @input Asset.AudioTrackAsset right
+    - // @input Asset.AudioTrackAsset neutral
+    - // @input Asset.AudioTrackAsset nextWord
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Players"}'
+    - // @input Component.AudioComponent wordPlayer
+    - // @input Component.AudioComponent effectPlayer
+    - '// @input Component.AudioComponent cuePlayer {"hint":"Moves to the object to practise next, so the sound comes from there"}'
+    - '// @ui {"widget":"group_end"}'

@@ -22,7 +22,8 @@ export interface ObjectPlacement {
   edge: number
   /** Extra shift of the card in cm, right and up as the user sees it. */
   cardOffset: vec2
-  /** Distance from the user's eyes to the card in cm. The brief asks for 110, and 160 at most. */
+  /** Distance from the user's eyes to the card in cm. The brief asks for about 110; a little more
+   * where the card would otherwise touch the edge of the view. */
   cardDistance: number
   /** Where the dot sits next to the anchor, in cm right and up as the user sees it. */
   dotOffset: vec2
@@ -50,7 +51,7 @@ const COLORFUL_HOME: RoomPlacement = {
       cardSide: "above",
       edge: 16,
       cardOffset: new vec2(6, 0),
-      cardDistance: 110,
+      cardDistance: 120,
       dotOffset: new vec2(16, 4)
     },
     {
@@ -72,21 +73,22 @@ const COLORFUL_HOME: RoomPlacement = {
       cardSide: "above",
       edge: 15,
       cardOffset: new vec2(4, 0),
-      cardDistance: 110,
+      cardDistance: 120,
       dotOffset: new vec2(24, 6),
       standIn: {position: new vec3(-95, -134, -235), yaw: 30}
     },
     {
       // Our door, against the pillar between the windows. The room's own doors are walled off here.
-      // The anchor is beside the handle.
+      // The anchor is the middle of the door. A 40 cm card beside a door is wider than the view,
+      // so the card hangs in front of the door's upper half; the lower half and the handle stay free.
       id: "door",
-      anchor: new vec3(176, -32, -353),
+      anchor: new vec3(200, -32, -325),
       lookRadius: 75,
-      cardSide: "left",
-      edge: 6,
+      cardSide: "above",
+      edge: 12,
       cardOffset: new vec2(0, 0),
-      cardDistance: 155,
-      dotOffset: new vec2(-14, 0),
+      cardDistance: 140,
+      dotOffset: new vec2(-52, 0),
       standIn: {position: new vec3(200, -134, -325), yaw: -49.5}
     },
     {

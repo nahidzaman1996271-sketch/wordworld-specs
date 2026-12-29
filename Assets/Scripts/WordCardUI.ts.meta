@@ -29,11 +29,18 @@
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
+    actionHost: false
     backingHost: false
     banglaText: false
+    buttonsHost: false
+    choicesHost: false
     englishText: false
     germanText: false
+    hearHost: false
+    hearIcon: false
     linesHost: false
+    progressHost: false
+    promptText: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -48,12 +55,26 @@
       germanText: !<reference.Text> 00000000-0000-0000-0000-000000000000
       englishText: !<reference.Text> 00000000-0000-0000-0000-000000000000
       banglaText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      promptText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      buttonsHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      choicesHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      actionHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      hearHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      hearIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      progressHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
     -
       {}
   InputLines:
     - "// @input SceneObject backingHost {\"hint\":\"Object that receives the card's rounded backing\"}"
-    - '// @input SceneObject linesHost {"hint":"Parent of the three text lines"}'
+    - '// @input SceneObject linesHost {"hint":"Parent of everything that is stacked on the card"}'
     - // @input Component.Text germanText
     - // @input Component.Text englishText
     - // @input Component.Text banglaText
+    - // @input Component.Text promptText
+    - '// @input SceneObject buttonsHost {"hint":"Holds the three choices and the single button, in the same place"}'
+    - // @input SceneObject choicesHost
+    - // @input SceneObject actionHost
+    - // @input SceneObject hearHost
+    - // @input Asset.Texture hearIcon
+    - '// @input SceneObject progressHost {"hint":"Holds the three progress dots"}'

@@ -29,6 +29,7 @@
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
+    only: false
     runOnStart: false
   ScriptTypesHidden:
     {}
@@ -40,8 +41,10 @@
     []
   DefaultScriptInputs:
     - runOnStart: false
+      only: ""
   ScriptTypes:
     -
       {}
   InputLines:
     - '// @input bool runOnStart {"hint":"Run every test when the Lens starts and print the results. Works without the LEAF plugin."}'
+    - '// @input string only {"hint":"Only run tests whose id contains this; empty runs all"}'

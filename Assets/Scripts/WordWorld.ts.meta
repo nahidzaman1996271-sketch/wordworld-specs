@@ -36,6 +36,7 @@
     firstHint: false
     line: false
     phone: false
+    sounds: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -47,6 +48,7 @@
   DefaultScriptInputs:
     - card: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
       firstHint: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      sounds: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
       dot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       line: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       cat: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
@@ -58,6 +60,7 @@
   InputLines:
     - // @input AssignableType_1 card
     - // @input AssignableType_2 firstHint
+    - // @input AssignableType_3 sounds
     - '// @input SceneObject dot {"hint":"One dot; copied for every object"}'
     - '// @input SceneObject line {"hint":"Thin box, 1 cm in every direction, stretched from the card to its object"}'
     - // @input SceneObject cat

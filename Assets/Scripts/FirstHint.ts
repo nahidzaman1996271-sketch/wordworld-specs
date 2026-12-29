@@ -26,6 +26,10 @@ export class FirstHint extends BaseScriptComponent {
     })
   }
 
+  get isShowing(): boolean {
+    return this.getSceneObject().enabled
+  }
+
   /** Also called when the first card opens, so the hint never covers a card. */
   dismiss(): void {
     this.getSceneObject().enabled = false
