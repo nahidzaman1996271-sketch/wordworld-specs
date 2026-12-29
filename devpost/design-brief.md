@@ -20,7 +20,7 @@ I am in my room, learning German. I look at a thing in the room, such as the cat
 ## Product or overlay
 - Type: overlay. It responds to things in the room.
 - What the real version would sense: which object you are looking at.
-- Stand-in for the preview: five objects are placed in the room as 3D models, and the Lens already knows which is which. It does not recognise anything. (default)
+- Stand-in for the preview: the cards sit on the preview room's own furniture, such as its chair and table, at positions set by hand. Things the room lacks, such as the cat, are added as 3D models. The Lens does not recognise anything. (Nahid chose this after seeing the first card.)
 
 ## The words (default)
 | Object | German | English | Bangla | Spelling gap | Three choices |
@@ -49,7 +49,7 @@ All except the door are in Nahid's practice sheet. The door adds a word with ü.
 - Where the user is looking during the main task: at the object, standing about 1 to 1.5 m away. (default)
 - Word card: beside the object, never covering it, a little below eye level, about 1.1 m away, 40 cm wide, always turned to face the user. (default)
 - der / die / das buttons and letter buttons: three in a row under the word, each about 10 cm wide. (default)
-- Objects: real size. The phone lies on the table and the cat sits on the floor by the chair. (default)
+- Objects: real size, in the "Colorful Home" preview room. The phone lies on the table and the cat sits on the floor. (default)
 
 ## Hands and input
 - Check, der / die / das, letters: pinch on a big button. (default)
@@ -78,8 +78,9 @@ Each one can be checked in Lens Studio's preview. (default)
 
 ## Risks and open questions
 - Bangla letters may not join correctly in Lens Studio text. Test this first. If they break, use pictures of the Bangla words.
-- The German voice still needs a source whose licence allows it, credited in CREDITS.md.
-- The five 3D models need the same licence check.
+- The German voices are recordings from Wikimedia Commons (CC BY-SA), credited in CREDITS.md. They say the word without der / die / das, so they don't give away the next step.
+- The positions fit one preview room. Another room needs its own positions.
+- Added 3D models need a licence check.
 - Comfort and real hand tracking can only be judged on real glasses.
 
 ## Build notes for CLAD
