@@ -1,6 +1,6 @@
-# Description draft
+# Description
 
-The hackathon's tips ask for a description in your own words. These are Nahid's own answers from 29 December 2026, with grammar corrected. The lines in *italics* were added by the AI assistant for facts Nahid did not mention. Nahid still has to approve the whole text.
+Approved by Nahid on 29 December 2026. The hackathon's tips ask for a description in your own words. These are Nahid's own answers with grammar corrected. The lines in *italics* were added by the AI assistant for facts Nahid did not mention.
 
 ---
 
