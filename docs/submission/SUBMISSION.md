@@ -31,11 +31,11 @@ Be open about these: it runs in the preview, it does not recognise objects, it d
 - [x] Video shows the Lens running in the preview, with no copyrighted music
 - [x] Video is in English or has English subtitles
 - [x] Description is in Nahid's own words
-- [ ] `devpost/design-brief.md` is in the repo
+- [x] `devpost/design-brief.md` is in the repo
 - [x] Test parts removed from the Lens
-- [ ] No secrets in the repo
+- [x] No secrets in the repo
 - [x] Teammates invited, after Nahid has checked the list
-- [ ] Nahid has read the rules, including that every member is a legal adult, and ticked the boxes
-- [ ] Nahid says "submit"
-- [ ] Repo is public
+- [x] Nahid has read the rules, including that every member is a legal adult, and confirmed the boxes, which Claude Code ticked at their request
+- [x] Nahid says "submit"
+- [x] Repo is public
 - [ ] Repo and video stay online until February 3, 4:00 AM Dhaka
