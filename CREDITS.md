@@ -20,6 +20,17 @@
 | Dot sphere and marker material (`Assets/Meshes/DotSphere.mesh`, `Assets/Materials/Marker.mat`, `unlit.graphShader`) | Lens Studio's built-in presets, Snap | Dots, and the line from a card to its object |
 | "Colorful Home" room | Snap, part of Lens Studio's preview; not included in this project | The room the Lens is shown in |
 
+## Demo video
+
+The video is not part of the Lens. It was made with these tools.
+
+| What | Where it comes from | Used for |
+|---|---|---|
+| Voice | Nahid's own recording, copied with Nahid's permission using Kokoro (`am_michael`, Apache 2.0) and Chatterbox (Resemble AI, MIT) | Reading the script |
+| HyperFrames and GSAP | HeyGen; GreenSock | Editing and moving text |
+| FFmpeg | FFmpeg project | Recording the preview and sound |
+| Inter; Noto Sans Bengali | SIL Open Font License 1.1 | Text in the video |
+
 The changed recordings stay under the same licence as their originals.
 
 Every font, sound and model added later is listed here with its licence.
