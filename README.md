@@ -1,6 +1,6 @@
 # WordWorld
 
-An AR vocabulary Lens for SPECS: everyday objects with their names beside them in English and Bangla.
+An AR Lens for SPECS for practising German words on the things in your room, with English and Bangla beside them.
 
 **Status:** planning. Nothing is built yet; this page will describe the finished Lens.
 
