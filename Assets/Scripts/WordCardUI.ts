@@ -18,6 +18,8 @@ const HEAR_SIZE = new vec2(4.6, 4.6)
 const PROGRESS_DOT = 1.1
 /** Looking this far beside the card, in cm, still counts as looking at it. */
 const LOOK_MARGIN = 4
+/** Where the card is laid out once at the start: far below the floor, beyond what the camera draws. */
+const OUT_OF_SIGHT = new vec3(0, -100000, 0)
 
 // The display is additive (black is transparent), so the backing is only a faint tint
 // and the text carries the contrast.
@@ -118,8 +120,10 @@ export class WordCardUI extends BaseScriptComponent {
   private action!: CardButton
   private hear!: CardButton
   private progressDots: RoundedRectangle[] = []
+  private layouts: FlexLayout[] = []
+  private isShown = false
 
-  /** Builds the card and leaves it hidden. Called once by WordWorld. */
+  /** Builds the card and hides it as soon as it is laid out. Called once by WordWorld. */
   initialize(): void {
     this.englishSize = this.englishText.size
     this.banglaSize = this.banglaText.size
@@ -128,10 +132,11 @@ export class WordCardUI extends BaseScriptComponent {
     this.buildProgress()
     this.buildLayout()
     this.faceUser()
-    this.hide()
+    this.hideWhenLaidOut()
   }
 
   show(view: CardView): void {
+    this.isShown = true
     this.getSceneObject().enabled = true
     this.germanText.size = view.german === undefined ? HIDDEN_SIZE : GERMAN_SIZE
     this.germanText.text = view.german ?? HIDDEN_GERMAN
@@ -162,6 +167,7 @@ export class WordCardUI extends BaseScriptComponent {
   }
 
   hide(): void {
+    this.isShown = false
     this.getSceneObject().enabled = false
   }
 
@@ -190,6 +196,30 @@ export class WordCardUI extends BaseScriptComponent {
     return (
       Math.abs(hit.x) <= CARD_SIZE.x / 2 + LOOK_MARGIN && Math.abs(hit.y) <= CARD_SIZE.y / 2 + LOOK_MARGIN
     )
+  }
+
+  /**
+   * UI Kit builds and lays out only what is switched on, and one frame late. Hidden from the start,
+   * the first card and the first three choices would each show one frame with everything in the
+   * wrong place. So all of it stays on, out of sight, until every layout has run once.
+   */
+  private hideWhenLaidOut(): void {
+    this.getTransform().setWorldPosition(OUT_OF_SIGHT)
+    // Hides in the frame after the last layout, so the contents of the buttons have started too.
+    const settled = this.createEvent("DelayedCallbackEvent")
+    settled.bind(() => {
+      if (!this.isShown) {
+        this.hide()
+      }
+    })
+    const waiting = new Set(this.layouts)
+    for (const layout of this.layouts) {
+      layout.onLayoutComplete.add(() => {
+        if (waiting.delete(layout) && waiting.size === 0) {
+          settled.reset(0)
+        }
+      })
+    }
   }
 
   private buildBacking(): void {
@@ -244,6 +274,7 @@ export class WordCardUI extends BaseScriptComponent {
     column.rowGap = LINE_GAP
     column.justifyContent = FlexJustify.Center
     column.alignItems = FlexAlign.Center
+    this.layouts.push(column)
   }
 
   private addLine(text: Text, height: number): void {
@@ -265,6 +296,7 @@ export class WordCardUI extends BaseScriptComponent {
     row.columnGap = gap
     row.justifyContent = FlexJustify.Center
     row.alignItems = FlexAlign.Center
+    this.layouts.push(row)
   }
 
   private faceUser(): void {
