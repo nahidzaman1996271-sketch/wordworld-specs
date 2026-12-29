@@ -8,9 +8,7 @@
     - !<own> be72f5bf-3e50-49a3-941a-97a54f1aa494
     - !<own> 5d853805-3086-4041-960d-47674b9c3543
     - !<own> ac6c8149-729a-4f46-9a38-cb064085745d
-    - !<own> 45b39563-c4d9-44c8-8b5f-7b839225cc95
     - !<own> 9962f755-6ee1-412a-bf61-da67ce1e62f5
-    - !<own> 61aeda8b-6273-4888-9f93-cece29affe58
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -1311,21 +1309,6 @@
   BlendNormals: false
   BlendShapes:
     {}
-- !<SceneObject/45b39563-c4d9-44c8-8b5f-7b839225cc95>
-  PrefabRemaps:
-    []
-  Name: "LeafIndex (tests, remove before publishing)"
-  Enabled: false
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 4841f4a2-f8b4-47f8-a173-815bd104306f
 - !<SceneObject/46b79537-a269-46f1-9483-500d7a4170d6>
   PrefabRemaps:
     []
@@ -1356,24 +1339,6 @@
     - !<own> 8fe2a532-9bf3-4cde-b598-04ce5470718d
   Components:
     []
-- !<ScriptComponent/4841f4a2-f8b4-47f8-a173-815bd104306f>
-  PrefabRemaps:
-    []
-  Name: LeafIndex
-  Enabled: true
-  ScriptAsset: !<reference> 7d3dfdee-7b3f-48f0-9fce-2b1b379b692d
-  ScriptInputsDefault:
-    runOnStart: true
-    only: true
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      runOnStart: false
-      only: ""
-  ScriptTypes:
-    "":
-      {}
 - !<SceneObject/4c195c04-c397-454e-bd08-3485f37d84fe>
   PrefabRemaps:
     []
@@ -1580,22 +1545,6 @@
   ScriptTypes:
     "":
       {}
-- !<SceneObject/61aeda8b-6273-4888-9f93-cece29affe58>
-  PrefabRemaps:
-    []
-  Name: AiPreviewAgent Handler
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> d28c0f0e-2c5f-44b3-a2c0-80c1a8a0f46d
-    - !<own> 8f62e11a-e9c3-4562-94c6-491efcf5e2e0
 - !<ScriptComponent/62967490-d66e-4479-8829-e5c9da5b5b57>
   PrefabRemaps:
     []
@@ -2306,22 +2255,6 @@
     - !<own> b859e31c-4c76-46bd-bd6a-042228e52728
   Components:
     []
-- !<ScriptComponent/8f62e11a-e9c3-4562-94c6-491efcf5e2e0>
-  PrefabRemaps:
-    []
-  Name: AgentInteractScript
-  Enabled: true
-  ScriptAsset: !<reference> 29091811-e792-46be-bfa4-28ddec5f11be
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      {}
-  ScriptTypes:
-    "":
-      {}
 - !<SceneObject/8fe2a532-9bf3-4cde-b598-04ce5470718d>
   PrefabRemaps:
     []
@@ -3335,22 +3268,6 @@
     - !<own> bb9036be-541f-49e7-9554-c297d354da21
   Components:
     []
-- !<ScriptComponent/d28c0f0e-2c5f-44b3-a2c0-80c1a8a0f46d>
-  PrefabRemaps:
-    []
-  Name: AgentInspectScript
-  Enabled: true
-  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      {}
-  ScriptTypes:
-    "":
-      {}
 - !<Text/d2fdf5af-1428-45a3-b2f3-cbb7572d37e3>
   PrefabRemaps:
     []

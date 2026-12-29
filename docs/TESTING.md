@@ -1,10 +1,12 @@
 # Testing
 
-State of 2026-12-29, milestone 3. Everything here was run in Lens Studio 5.26's preview (SPECS 27, room "Colorful Home") or on the computer. **Nothing has been tested on glasses, and nobody has listened to the sounds in the Lens yet.**
+State of 2026-12-29, after the clean-up for publishing. Everything here was run in Lens Studio 5.26's preview (SPECS 27, room "Colorful Home") or on the computer. **Nothing has been tested on glasses.**
+
+Nahid tried the Lens in the preview on 2026-12-29 and said it works well.
 
 ## Done criteria
 
-LEAF scenarios in `Assets/Scripts/Tests/`, all run in one go on the finished version. They turn the Lens camera and press the buttons through Interaction Kit, starting each test with no progress.
+LEAF scenarios, all run in one go on the finished version, before the test tools were removed. Their sources are now in `tools/leaf-scenarios/`. They turn the Lens camera and press the buttons through Interaction Kit, starting each test with no progress.
 
 | Done criterion | Scenario | Result | What it checks |
 |---|---|---|---|
@@ -54,17 +56,27 @@ How far the card reaches from the middle of the view while looking at the object
 - The user's own room. All positions fit the preview room only.
 - Speed, heat and battery.
 
-## Run the tests again
+## Clean version for publishing
 
-1. In the scene, switch on "LeafIndex (tests, remove before publishing)" and tick **Run On Start**. **Only** can hold part of a test name.
-2. Refresh the preview and look for `[LeafIndex]` in the log. All seven take about 6 minutes.
-3. Switch both off again.
+Removed on 2026-12-29, after checking that nothing else in the project uses them:
 
-The LEAF editor plugin is not needed and has not been approved.
+- The scene objects "LeafIndex (tests, remove before publishing)" and "AiPreviewAgent Handler".
+- The folder `Assets/Scripts/Tests`. The scenarios are kept in `tools/leaf-scenarios/`.
+- The packages Leaf, Bitmoji 3D, AiPreviewAgentInspect and AiPreviewAgentInteract, and the Leaf plugin in `Plugins/`.
+- `simple_pbr.graphShader` and `Base.png` in `Assets/Materials`, left over from the first box chair.
 
-## Remove before publishing
+Checked afterwards in the preview, with simulated head turns and mouse clicks and by looking at pictures. The LEAF scenarios were not run again on this version.
 
-- The scene object "LeafIndex (tests, remove before publishing)". It is switched off, but its list of tests is still loaded at the start and printed to the log.
-- The folder `Assets/Scripts/Tests`.
-- The packages Leaf and Bitmoji 3D, and the Leaf plugin in `Plugins/`.
-- The scene object "AiPreviewAgent Handler" and the packages AiPreviewAgentInspect and AiPreviewAgentInteract. Lens Studio's preview tools added them.
+| Check | Result |
+|---|---|
+| TypeScript compiles | Pass |
+| Start after a preview reset | No errors. Only warnings from Snap's packages and the renderer |
+| The five cards open | Pass: chair, table, cat, door and phone, each with English, Bangla and "?" for the German |
+| One full round for the chair, all answers right | Pass: Check, "der", "u", then "der Stuhl", "Right. 2 more times." and one green dot. Next closed the card. The log shows the word recording and the "right" sound being opened |
+| `node --test tools/practice.test.ts` | 14 of 14 passed |
+
+## Run the LEAF tests again
+
+`tools/leaf-scenarios/README.md` says how to put them back.
+
+Lens Studio's preview tools for AI agents may add "AiPreviewAgent Handler" and its two packages again. Remove them before publishing.

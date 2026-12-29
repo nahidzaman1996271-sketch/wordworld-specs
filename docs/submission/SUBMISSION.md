@@ -30,11 +30,11 @@ Be open about these: it runs in the preview, it does not recognise objects, it d
 - [ ] Video is under 2 minutes and **public** on YouTube
 - [ ] Video shows the Lens running in the preview, with no copyrighted music
 - [ ] Video is in English or has English subtitles
-- [ ] Description is in Nahid's own words
+- [x] Description is in Nahid's own words
 - [ ] `devpost/design-brief.md` is in the repo
-- [ ] Test parts removed from the Lens
+- [x] Test parts removed from the Lens
 - [ ] No secrets in the repo
-- [ ] Teammates invited, after Nahid has checked the list
+- [x] Teammates invited, after Nahid has checked the list
 - [ ] Nahid has read the rules, including that every member is a legal adult, and ticked the boxes
 - [ ] Nahid says "submit"
 - [ ] Repo is public

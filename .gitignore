@@ -26,3 +26,4 @@ Workspaces/
 node_modules/
 .env
 .env.*
+/spk_debug_key.pem

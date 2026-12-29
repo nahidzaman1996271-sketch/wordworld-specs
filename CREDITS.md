@@ -18,8 +18,6 @@
 | Three soft sounds (`Assets/Sounds/right.wav`, `neutral.wav`, `next.wav`) | Made in this project by our own script, `tools/make_sounds.py`, MIT | Right, not right, and the next word |
 | Speaker icon "volume_up" (`Assets/Icons/volume_up.png`) | Google Material Symbols, Apache 2.0, imported with Lens Studio's icon tool | The button that plays the word again |
 | Dot sphere and marker material (`Assets/Meshes/DotSphere.mesh`, `Assets/Materials/Marker.mat`, `unlit.graphShader`) | Lens Studio's built-in presets, Snap | Dots, and the line from a card to its object |
-| Leaf 4.0.1 package, with its editor plugin (`Plugins/`) | Snap, free in the Lens Studio Asset Library, Snap's terms | Tests only |
-| Bitmoji 3D 10.0.1 package | Snap, installed automatically because Leaf needs it, Snap's terms | Not used by the Lens itself |
 | "Colorful Home" room | Snap, part of Lens Studio's preview; not included in this project | The room the Lens is shown in |
 
 The changed recordings stay under the same licence as their originals.
