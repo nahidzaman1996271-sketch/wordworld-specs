@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/3a7a6972-332a-402d-86dd-c106b0289bd3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> aac7ee21-4b08-47fe-8543-6dab4438c795
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> aac7ee21-4b08-47fe-8543-6dab4438c795
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 896d9376-921d-4bac-8f47-95288aa11bcf
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/896d9376-921d-4bac-8f47-95288aa11bcf>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 646ba4d7-efc7-47e9-ba8c-8e744e660c54
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    backingHost: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - backingHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject backingHost {"hint":"Object that receives the rounded backing"}'

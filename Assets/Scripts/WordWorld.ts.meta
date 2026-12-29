@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/2cbc1ef9-15a6-4411-a85b-ade0e0fe15d3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 5a9f9dc7-88f2-4219-89a3-6dea83621df6
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 5a9f9dc7-88f2-4219-89a3-6dea83621df6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 44798e9a-974f-47a7-9065-eef7e5b5ccb5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/44798e9a-974f-47a7-9065-eef7e5b5ccb5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: bcdc6595-e047-4569-9dd2-fd2004b9ea5e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    card: false
+    cat: false
+    door: false
+    dot: false
+    firstHint: false
+    line: false
+    phone: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - card: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      firstHint: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      dot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      line: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cat: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      door: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      phone: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 card
+    - // @input AssignableType_2 firstHint
+    - '// @input SceneObject dot {"hint":"One dot; copied for every object"}'
+    - '// @input SceneObject line {"hint":"Thin box, 1 cm in every direction, stretched from the card to its object"}'
+    - // @input SceneObject cat
+    - // @input SceneObject door
+    - // @input SceneObject phone

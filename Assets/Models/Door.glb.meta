@@ -1,0 +1,228 @@
+- !<AssetImportMetadata/ee88bec1-a520-4d42-afef-f4ccd2d23168>
+  ImportedAssetIds:
+    .hidden/Door frame: !<reference> bfadec57-669c-4522-bda1-43b5304364fc
+    046ebcf1fc8b29f3: !<reference> 8ec2caa2-aea3-425e-930e-7f51a63a3322
+    10406001534172a2: !<reference> 912586a3-9573-42cd-9498-edac01e94bb8
+    26ba073d67b9d0dd: !<reference> c7ca8e1b-b078-4da0-8557-0eaa3fded9b5
+    35ed398fdc676b20: !<reference> 886b3e66-1376-401f-872e-4b4eeae85e68
+    72a2b53732ba4140: !<reference> 2dc5b4ef-3927-4aa7-8793-f33dcd487efb
+    88ab437fd121cc69: !<reference> 6e43f291-e4f7-46c4-9730-524bf33ed4f3
+    8c2c6f3cf8d060fd: !<reference> bb32af72-9a33-4f32-8f66-ca744edda5f3
+    9f82eab79a98dc38: !<reference> e060d31b-5a1f-4901-b040-56e9b0c42e79
+    Materials/Door frame: !<reference> 55ed5a8b-83d8-479d-9b9e-bc3005584b6c
+    Materials/Door frame|Door frame|GraphPassInfo: !<reference> 8a973bcf-b691-4f0b-a2fa-c195344fb406
+    Materials/Door groove: !<reference> 77274763-23f7-442e-9167-4884aeedbe59
+    Materials/Door groove|Door groove|GraphPassInfo: !<reference> 644b8229-2425-435d-b2ba-30124ba178d7
+    Materials/Door leaf: !<reference> bf4a4b1b-57e7-4c7c-8227-5a0d9d252928
+    Materials/Door leaf|Door leaf|GraphPassInfo: !<reference> c95d3655-32ff-4fe9-917d-9291d2b076c6
+    Materials/Door metal: !<reference> e7560a36-ca31-4bbb-968a-3b3bd72d46c9
+    Materials/Door metal|Door metal|GraphPassInfo: !<reference> 1f29925e-1153-4cd9-82e8-d637039b31ea
+    Materials/Door panel: !<reference> d4285388-298f-44e9-8a01-92a0e7dae353
+    Materials/Door panel|Door panel|GraphPassInfo: !<reference> 4eecb347-abcb-443b-a250-c9c5d386004b
+    Meshes/Door: !<reference> 21e21843-f9ad-43dd-9933-03c219c049ac
+    Meshes/Door1: !<reference> e2987f91-96a6-49d3-9b7c-1e8b93938ac6
+    Meshes/Door2: !<reference> d5324a45-751a-4bda-94c5-bbaf85f8742d
+    Meshes/Door3: !<reference> bad966b2-73f5-4f1d-aa98-d621a7406466
+    Meshes/Door4: !<reference> 22a80c48-29a9-4934-936f-806fc7641182
+    Scene: !<reference> 4c4a17aa-df59-4194-805c-f444400ac4f4
+    b1923efcde386540: !<reference> addf9aec-9a2d-4f57-b521-0a244db1b4a8
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 4c4a17aa-df59-4194-805c-f444400ac4f4
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> e52e3001-cb65-480c-93e9-7b85a250f81e
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/2dc5b4ef-3927-4aa7-786c-0cc232b78104>
+  PrefabRemaps:
+    []
+  Name: Door
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d4285388-298f-44e9-8a01-92a0e7dae353
+  Mesh: !<reference> bad966b2-73f5-4f1d-aa98-d621a7406466
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6e43f291-e4f7-46c4-68cf-adb40cc12b0c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bb32af72-9a33-4f32-7099-358bb1225a0c
+  Components:
+    []
+- !<SceneObject/886b3e66-1376-401f-78d1-b4b11517a197>
+  PrefabRemaps:
+    []
+  Name: Door
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8ec2caa2-aea3-425e-6cf1-80ae59c5ccdd
+    - !<own> addf9aec-9a2d-4f57-4ade-f5dbb24e4b57
+    - !<own> 912586a3-9573-42cd-6b67-1253fe16b447
+    - !<own> 2dc5b4ef-3927-4aa7-786c-0cc232b78104
+    - !<own> e060d31b-5a1f-4901-4fbf-a9164f3bd186
+- !<RenderMeshVisual/8ec2caa2-aea3-425e-6cf1-80ae59c5ccdd>
+  PrefabRemaps:
+    []
+  Name: Door
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 55ed5a8b-83d8-479d-9b9e-bc3005584b6c
+  Mesh: !<reference> 21e21843-f9ad-43dd-9933-03c219c049ac
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/912586a3-9573-42cd-6b67-1253fe16b447>
+  PrefabRemaps:
+    []
+  Name: Door
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 77274763-23f7-442e-9167-4884aeedbe59
+  Mesh: !<reference> d5324a45-751a-4bda-94c5-bbaf85f8742d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/addf9aec-9a2d-4f57-4ade-f5dbb24e4b57>
+  PrefabRemaps:
+    []
+  Name: Door
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bf4a4b1b-57e7-4c7c-8227-5a0d9d252928
+  Mesh: !<reference> e2987f91-96a6-49d3-9b7c-1e8b93938ac6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/bb32af72-9a33-4f32-7099-358bb1225a0c>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 886b3e66-1376-401f-78d1-b4b11517a197
+  Components:
+    []
+- !<SceneObject/c7ca8e1b-b078-4da0-7aa8-f155c021264a>
+  PrefabRemaps:
+    []
+  Name: Door
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6e43f291-e4f7-46c4-68cf-adb40cc12b0c
+  Components:
+    []
+- !<RenderMeshVisual/e060d31b-5a1f-4901-4fbf-a9164f3bd186>
+  PrefabRemaps:
+    []
+  Name: Door
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e7560a36-ca31-4bbb-968a-3b3bd72d46c9
+  Mesh: !<reference> 22a80c48-29a9-4934-936f-806fc7641182
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/e52e3001-cb65-480c-93e9-7b85a250f81e>
+  Prototype: !<ObjectOwner/f0ca83b6-c8f3-4aef-84f1-a20d383c6248>
+    PackagePath: ""
+    objects:
+      - !<own> c7ca8e1b-b078-4da0-7aa8-f155c021264a

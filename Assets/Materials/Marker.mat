@@ -1,8 +1,8 @@
-- !<Material/36663150-a5e9-4cb1-b1e7-2aa228f2af5c>
+- !<Material/c965c483-8a8e-49e7-8263-1fa69d951bcc>
   PackagePath: ""
   PassesInfo:
-    - !<own> 7b850f50-32a8-4d76-b3bd-b077978bd52f
-- !<PassInfo/7b850f50-32a8-4d76-b3bd-b077978bd52f>
+    - !<own> bbcda942-1c24-4ac9-90be-a8016688e254
+- !<PassInfo/bbcda942-1c24-4ac9-90be-a8016688e254>
   CachedProperties:
     - Port_Depth_N004:
         typeIdx: 1
@@ -25,12 +25,12 @@
     - Port_GSplatScale_N004:
         typeIdx: 4
         value: {x: 0.000000, y: 0.000000, z: 0.000000}
-    - Port_LODValue_N001:
+    - Port_LODValue_N157:
         typeIdx: 1
         value: 0.000000
-    - Port_Normal_N006:
-        typeIdx: 4
-        value: {x: 0.000000, y: 1.000000, z: 0.000000}
+    - Port_LODValue_N389:
+        typeIdx: 1
+        value: 0.000000
     - Port_PrevWorldPosition_N004:
         typeIdx: 4
         value: {x: 0.000000, y: 0.000000, z: 0.000000}
@@ -40,9 +40,18 @@
     - Port_RayOrigin_N004:
         typeIdx: 4
         value: {x: 0.000000, y: 0.000000, z: 0.000000}
-    - Port_UVCoord_N001:
-        typeIdx: 3
-        value: {x: 0.000000, y: 0.000000}
+    - Port_Speed_N022:
+        typeIdx: 1
+        value: 1.000000
+    - Port_Speed_N063:
+        typeIdx: 1
+        value: 1.000000
+    - Port_Value3_N001:
+        typeIdx: 1
+        value: 0.000000
+    - Port_Value4_N001:
+        typeIdx: 1
+        value: 0.000000
     - Port_WorldNormal_N004:
         typeIdx: 4
         value: {x: 0.000000, y: 1.000000, z: 0.000000}
@@ -64,40 +73,22 @@
   FrustumCullPad: 0.000000
   InstanceCount: 1
   Defines:
-    - ENABLE_BASE_TEX
+    - NODE_13_DROPLIST_ITEM 0
+    - NODE_27_DROPLIST_ITEM 0
+    - NODE_49_DROPLIST_ITEM 0
+    - NODE_69_DROPLIST_ITEM 0
   BlendMode: Disabled
   Properties:
-    Port_AO_N006:
-      typeIdx: 4
-      value: {x: 1.000000, y: 1.000000, z: 1.000000}
-    Port_Emissive_N006:
-      typeIdx: 4
-      value: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Port_SpecularAO_N006:
-      typeIdx: 4
-      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+    Port_Default_N204:
+      typeIdx: 1
+      value: 1.000000
+    Port_Default_N369:
+      typeIdx: 5
+      value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
     PreviewEnabled:
       typeIdx: 0
       value: 0
     baseColor:
       typeIdx: 5
-      value: {x: 0.860000, y: 0.740000, z: 0.580000, w: 1.000000}
-    baseTex:
-      typeIdx: 9
-      value:
-        id: 843241c6-81c8-4e13-afef-dfee189a35b3
-        sampler:
-          filteringMode: Trilinear
-          wrapModeU: Repeat
-          wrapModeV: Repeat
-          wrapModeW: Repeat
-          borderColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
-          mipmaps: false
-        type: Texture2D
-    metallic:
-      typeIdx: 1
-      value: 0.000000
-    roughness:
-      typeIdx: 1
-      value: 0.800000
-  Pass: !<reference> d7ed1c8c-553c-45d4-bb5d-317851a708a9
+      value: {x: 0.750000, y: 0.900000, z: 1.000000, w: 1.000000}
+  Pass: !<reference> 7d02779d-ab16-485d-8c7e-2565a449e61d

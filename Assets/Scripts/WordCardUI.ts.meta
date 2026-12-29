@@ -34,7 +34,6 @@
     englishText: false
     germanText: false
     linesHost: false
-    wordId: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -44,8 +43,7 @@
   Attachments:
     []
   DefaultScriptInputs:
-    - wordId: chair
-      backingHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+    - backingHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       linesHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       germanText: !<reference.Text> 00000000-0000-0000-0000-000000000000
       englishText: !<reference.Text> 00000000-0000-0000-0000-000000000000
@@ -54,7 +52,6 @@
     -
       {}
   InputLines:
-    - '// @input string wordId = "chair" {"hint":"Id of the word in WordData.ts: chair, table, cat, door or phone"}'
     - "// @input SceneObject backingHost {\"hint\":\"Object that receives the card's rounded backing\"}"
     - '// @input SceneObject linesHost {"hint":"Parent of the three text lines"}'
     - // @input Component.Text germanText

@@ -1,0 +1,228 @@
+- !<AssetImportMetadata/4a43dfe4-8c93-4412-be30-7f3cd41895e8>
+  ImportedAssetIds:
+    .hidden/Phone body: !<reference> 7957adcd-8ba0-4062-b535-8a46bbae69ef
+    26ba073d67b9d0dd: !<reference> 2ef72ea1-303a-4c0b-8009-d7770852c29b
+    2e981a6460f82e7b: !<reference> 7cbc2320-692b-40bf-949c-4ea109a61091
+    88ab437fd121cc69: !<reference> d9cfd464-f559-487a-a51b-5261003bc85a
+    8c2c6f3cf8d060fd: !<reference> 3cc1cd59-a6a8-4a7e-95a5-8d39e041cea6
+    Materials/Phone body: !<reference> 2e63cea6-8355-4d27-be2f-088f60988d13
+    Materials/Phone body|Phone body|GraphPassInfo: !<reference> e5539b8f-c468-41d5-b4ad-874c041ab50e
+    Materials/Phone screen: !<reference> d9bd9999-2091-4572-a84b-bced3f6a35ea
+    Materials/Phone screen|Phone screen|GraphPassInfo: !<reference> 63504360-4816-4dea-9691-98cc01f2fd15
+    Materials/Phone soft: !<reference> fdd3293d-432a-40c1-9a78-bb6ae50e85c4
+    Materials/Phone soft|Phone soft|GraphPassInfo: !<reference> 9f8414da-d889-4f18-b33c-1b4427585090
+    Materials/Phone warm: !<reference> 57405846-6cdc-47a6-b5e0-4cd6ba64d909
+    Materials/Phone warm|Phone warm|GraphPassInfo: !<reference> d19c8934-6acb-4e77-bea2-072828f68b12
+    Materials/Phone white: !<reference> e3307aba-14b9-4bdf-a56d-13680f8a795d
+    Materials/Phone white|Phone white|GraphPassInfo: !<reference> 4b4502aa-c778-4d31-95e2-a948e1f41d04
+    Meshes/Phone: !<reference> 09ac5c7a-db62-4630-88f2-c3ae26c4dbba
+    Meshes/Phone1: !<reference> d596c9c5-9fa2-4c52-ad04-2267366d3ec7
+    Meshes/Phone2: !<reference> 6fcac5f7-8fd3-4ffd-bf70-674ebbd7dab4
+    Meshes/Phone3: !<reference> 57f351c1-f55f-4f72-ae9e-2ec3eff9d383
+    Meshes/Phone4: !<reference> 5eec8b01-6c26-40b3-aae2-c15389c89531
+    Scene: !<reference> 9ca37d13-6d66-484d-acde-4b3bd4ad96a4
+    a27ee8055e3dc241: !<reference> 91917726-81ed-4d10-8a49-d6aedd019b77
+    af0d51aa2cfae836: !<reference> a9efad9d-ca6b-460a-a193-f909c4382e69
+    c10d12b3e8f3a2db: !<reference> bdd70a4c-0524-4280-82bb-50e3a5b7c8c5
+    e31760bc8ffbf2ff: !<reference> 8acff439-eabd-4d8b-b1bc-d6b72d6abff6
+    eaf7761b38f7c121: !<reference> a5f79b7d-47ac-4db4-8141-547d81e0fc2f
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 9ca37d13-6d66-484d-acde-4b3bd4ad96a4
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 55443afa-c857-4d58-9cac-e9eb7f2984d4
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/2ef72ea1-303a-4c0b-7ff6-2888f7ad3d64>
+  PrefabRemaps:
+    []
+  Name: Phone
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d9cfd464-f559-487a-5ae4-ad9effc437a5
+  Components:
+    []
+- !<SceneObject/3cc1cd59-a6a8-4a7e-6a5a-72c61fbe3159>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8acff439-eabd-4d8b-4e43-2948d2954009
+  Components:
+    []
+- !<ObjectPrefabAssetData/55443afa-c857-4d58-9cac-e9eb7f2984d4>
+  Prototype: !<ObjectOwner/ba9f51a4-b207-432b-b227-3c766520e252>
+    PackagePath: ""
+    objects:
+      - !<own> 2ef72ea1-303a-4c0b-7ff6-2888f7ad3d64
+- !<RenderMeshVisual/7cbc2320-692b-40bf-6b63-b15ef659ef6e>
+  PrefabRemaps:
+    []
+  Name: Phone
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d9bd9999-2091-4572-a84b-bced3f6a35ea
+  Mesh: !<reference> d596c9c5-9fa2-4c52-ad04-2267366d3ec7
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8acff439-eabd-4d8b-4e43-2948d2954009>
+  PrefabRemaps:
+    []
+  Name: Phone
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a9efad9d-ca6b-460a-5e6c-06f63bc7d196
+    - !<own> 7cbc2320-692b-40bf-6b63-b15ef659ef6e
+    - !<own> a5f79b7d-47ac-4db4-7ebe-ab827e1f03d0
+    - !<own> 91917726-81ed-4d10-75b6-295122fe6488
+    - !<own> bdd70a4c-0524-4280-7d44-af1c5a48373a
+- !<RenderMeshVisual/91917726-81ed-4d10-75b6-295122fe6488>
+  PrefabRemaps:
+    []
+  Name: Phone
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fdd3293d-432a-40c1-9a78-bb6ae50e85c4
+  Mesh: !<reference> 57f351c1-f55f-4f72-ae9e-2ec3eff9d383
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a5f79b7d-47ac-4db4-7ebe-ab827e1f03d0>
+  PrefabRemaps:
+    []
+  Name: Phone
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e3307aba-14b9-4bdf-a56d-13680f8a795d
+  Mesh: !<reference> 6fcac5f7-8fd3-4ffd-bf70-674ebbd7dab4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a9efad9d-ca6b-460a-5e6c-06f63bc7d196>
+  PrefabRemaps:
+    []
+  Name: Phone
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2e63cea6-8355-4d27-be2f-088f60988d13
+  Mesh: !<reference> 09ac5c7a-db62-4630-88f2-c3ae26c4dbba
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/bdd70a4c-0524-4280-7d44-af1c5a48373a>
+  PrefabRemaps:
+    []
+  Name: Phone
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 57405846-6cdc-47a6-b5e0-4cd6ba64d909
+  Mesh: !<reference> 5eec8b01-6c26-40b3-aae2-c15389c89531
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d9cfd464-f559-487a-5ae4-ad9effc437a5>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3cc1cd59-a6a8-4a7e-6a5a-72c61fbe3159
+  Components:
+    []
