@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/3f254cf7-f96e-4ac4-b075-3553a8ce30df>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 67ca5c62-601b-4fc5-b4a9-fa12560e7993
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 67ca5c62-601b-4fc5-b4a9-fa12560e7993
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 74a9717f-310e-4c1d-bfdc-7043c76d4220
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/74a9717f-310e-4c1d-bfdc-7043c76d4220>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: c45cb0e7-f29d-4174-bf4f-8e47e1308d44
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    backingHost: false
+    banglaText: false
+    englishText: false
+    germanText: false
+    linesHost: false
+    wordId: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - wordId: chair
+      backingHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      linesHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      germanText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      englishText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      banglaText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string wordId = "chair" {"hint":"Id of the word in WordData.ts: chair, table, cat, door or phone"}'
+    - "// @input SceneObject backingHost {\"hint\":\"Object that receives the card's rounded backing\"}"
+    - '// @input SceneObject linesHost {"hint":"Parent of the three text lines"}'
+    - // @input Component.Text germanText
+    - // @input Component.Text englishText
+    - // @input Component.Text banglaText
